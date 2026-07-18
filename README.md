@@ -126,8 +126,8 @@ Worked against the assignment's own example (3 sales of ₹40 each, one rejected
 
 ```bash
 npm install
-npm start          # starts the API on :3000
-npm test           # runs test/scenario.js, an end-to-end run of the assignment's worked example
+npm start          
+npm test           # runs test
 ```
 
 ## 8. What's Deliberately Out of Scope
